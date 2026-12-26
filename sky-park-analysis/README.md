@@ -57,6 +57,11 @@ questions.
 - What purchasing patterns could support future marketing strategies?
 
 ---
+## Dataset Information
+
+This project uses an educational dataset representing a fictional
+business scenario. All data cleaning, calculations, analysis, and
+dashboard development were performed independently.
 
 ## My Approach
 
