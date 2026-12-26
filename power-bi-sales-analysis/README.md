@@ -54,7 +54,7 @@ interactive filters, navigation buttons, and custom tooltips.
 
 ## 01. Executive Summary
 
-![Executive Summary](./screenshots/executive-summary.png)
+![Executive Summary](./screenshots/executive-summary.jpg)
 
 This page provides a consolidated overview of the company's
 financial and commercial performance.
@@ -93,7 +93,7 @@ product mix could help identify the main drivers of this decline.
 
 ## 02. Product Performance
 
-![Product Performance](./screenshots/product-performance.png)
+![Product Performance](./screenshots/product-performance.jpg)
 
 This dashboard evaluates individual product performance and
 helps identify commercial opportunities across different
@@ -121,7 +121,7 @@ product promotions, and commercial strategies.
 
 ## 03. Customer & Store Analysis
 
-![Customer and Store Analysis](./screenshots/customer-store-analysis.png)
+![Customer and Store Analysis](./screenshots/customer-store-analysis.jpg)
 
 This dashboard explores customer behavior, customer acquisition,
 and geographic differences in business performance.
@@ -155,7 +155,7 @@ and purchasing behavior.
 
 ## 04. Trend Analysis
 
-![Trend Analysis](./screenshots/trend-analysis.png)
+![Trend Analysis](./screenshots/trend-analysis.jpg)
 
 This dashboard examines historical business performance through
 time intelligence calculations and trend analysis.
