@@ -49,6 +49,11 @@ Finally, I designed four interconnected report pages with
 interactive filters, navigation buttons, and custom tooltips.
 
 ---
+## Dataset Information
+
+This project uses an educational dataset representing a fictional
+business scenario. All data cleaning, calculations, analysis, and
+dashboard development were performed independently.
 
 # Dashboard Overview
 
