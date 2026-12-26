@@ -121,7 +121,7 @@ interactive dashboard.
 
 ## Interactive Dashboard
 
-![Sky Park Sales and Visitor Behavior Dashboard](./screenshots/dashboard.png)
+![Sky Park Sales and Visitor Behavior Dashboard](./screenshots/Sky-1.png)
 
 The final dashboard consolidates financial and operational
 metrics into a single interactive reporting environment.
