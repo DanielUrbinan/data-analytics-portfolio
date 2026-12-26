@@ -248,5 +248,5 @@ filter context.
 
 Data Analyst | Machine Learning | Web Development
 
-[LinkedIn](https://www.linkedin.com/in/daniel-urbina-6532981aa/) ·
+[LinkedIn](https://www.linkedin.com/in/danielurbina1/) ·
 [GitHub](https://github.com/DanielUrbinan)
