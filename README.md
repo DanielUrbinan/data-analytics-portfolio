@@ -115,7 +115,7 @@ Beyond data analytics, I also develop machine learning models and interactive we
 
 - [Archetype AI — Fantasy Character Classification](https://github.com/DanielUrbinan/fantasy-character-classifier)
 - [GitHub Profile](https://github.com/DanielUrbinan)
-- [LinkedIn](https://www.linkedin.com/in/daniel-urbina-6532981aa/)
+- [LinkedIn](https://www.linkedin.com/in/danielurbina1/)
 
 ---
 
