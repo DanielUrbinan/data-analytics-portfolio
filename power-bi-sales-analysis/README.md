@@ -155,7 +155,7 @@ and purchasing behavior.
 
 ## 04. Trend Analysis
 
-![Trend Analysis](./screenshots/trend-analysis.jpg)
+![Trend Analysis](./screenshots/trend-Analysis.jpg)
 
 This dashboard examines historical business performance through
 time intelligence calculations and trend analysis.
